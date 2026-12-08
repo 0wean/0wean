@@ -1,9 +1,7 @@
 ## Hi there 👋
 
 
-  I'm a freshman student at the University of Arizona majoring in Sofware Engineering and I have a lot of interest in Machine Learning and Open Source Development.
-    I'm currently working on learning algorithims, Machine Learning Projects, and developing a resume/Github Portfolio.
-    My current goals contributing to Open Source Projects and building scalable AI systems.
+  I'm a freshman student at the University of Arizona majoring in Sofware Engineering and I have a lot of interest in Open Source Development.
 <!--
 **0wean/0wean** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
